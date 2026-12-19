@@ -1,0 +1,5 @@
+displayName = Minecraft Inventory Controls
+author = Goon Cube
+version = 0.1
+side = Client
+buildIgnore = *.csproj, *.user, obj\*, bin\*, .vs\*, README.md

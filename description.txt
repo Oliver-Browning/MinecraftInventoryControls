@@ -1,0 +1,6 @@
+Minecraft-style inventory controls for Terraria.
+
+- Hover over any inventory or chest slot and press a hotbar number key to swap that item into the matching hotbar slot.
+- Shift-click a stack to send it to the other side: chest to inventory, inventory to chest, or hotbar to main inventory and back when no chest is open.
+
+Both features can be turned on or off in the mod config. Client-side only, so it works on servers that don't have the mod.

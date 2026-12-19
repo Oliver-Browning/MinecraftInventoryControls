@@ -1,0 +1,15 @@
+Configs: {
+	ControlsConfig: {
+		DisplayName: Minecraft Inventory Controls
+
+		EnableHotbarSwap: {
+			Label: Number-key hotbar swap
+			Tooltip: Hover over a slot and press a hotbar key (1-0) to swap that item into the matching hotbar slot.
+		}
+
+		EnableShiftClick: {
+			Label: Minecraft-style shift-click
+			Tooltip: Shift-click moves a stack between the open chest and your inventory, or between hotbar and main inventory when no chest is open. Replaces vanilla shift-click to trash.
+		}
+	}
+}
